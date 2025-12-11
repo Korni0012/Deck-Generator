@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Deck Generator</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="szyld">
+            <h1>Deck Generator</h1>
+        </div>
+    </header>
+
+
+
+    <section class="body">
+        <div class="background">
+
+            <div class="uklad_deck">
+                <div class="deck_border">
+                    <div class="pole"></div>
+
+                    <div class="pole"></div>
+
+                    <div class="pole"></div>
+
+                    <div class="pole"></div>
+
+                    <div class="pole"></div>
+
+                    <div class="pole"></div>
+
+                    <div class="pole"></div>
+
+                    <div class="pole"></div>
+                </div>
+                <button class="button">Losuj Deck</button>
+            </div>
+
+
+            <div class="uklad_opcje">
+
+                <div class="opcje_do_wyboru">
+                    <h3>Filtry Losowania</h3>
+
+                    <div class="filter_columns">
+
+                        <div class="filter_column">
+                            <h4>Koszt:</h4>
+                            <div id="checkboxes-value"></div>
+                        </div>
+
+                        <div class="filter_column">
+                            <h4>Typ:</h4>
+                            <div id="checkboxes-type"></div>
+                        </div>
+
+                        <div class="filter_column">
+                            <h4>Specyfikacja:</h4>
+                            <div id="checkboxes-spec"></div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="spis_kart">
+                    <h3>Lista Dostępnych Kart</h3>
+                    <select id="cards-list">
+                        <option value="" disabled selected>Zobacz Dostępne Karty :)</option>
+                    </select>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <footer class="footer">
+        <div class="autor">
+            <p>&copy; 2025 Konrad Boroń. Wszelkie prawa zastrzeżone.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

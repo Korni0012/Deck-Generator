@@ -1,0 +1,258 @@
+.body {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    height: auto;
+    width: 100%;
+
+    margin-bottom: auto;
+
+    background: none
+}
+
+@keyframes textColor {
+    0%, 100% { color: #ffffff; }
+    50% { color: #e0f5ff; }
+}
+
+@keyframes rotateBorderGradient {
+    0% {
+        background-position: 0% center;
+    }
+    100% {
+        background-position: 300% center;
+    }
+}
+
+.background {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+
+    width: 100%;
+    height: auto;
+}
+
+.uklad_deck {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+
+    width: 100%;
+    height: auto;
+
+    min-height: 250px;
+
+    background-image: url('../pictures/tło_CR.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: repeat;
+
+    box-shadow: 0 25px 15px rgba(0, 0, 0, 0.6);
+}
+
+.deck_border {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 3%;
+
+    border-radius: 20px;
+
+    padding: 20px;
+    margin-top: 50px;
+
+    width: 800px;
+    height: 500px;
+
+    border: 10px solid transparent;
+    background: linear-gradient(0deg, #0a63d0 0%, #0f1429 100%), linear-gradient(90deg, #77b4ff 0%, #0a63d0 10%, #0f1429 40%, #0f1429 60%, #0a63d0 90%, #77b4ff 100% );
+    background-origin: padding-box, border-box;
+    background-clip: padding-box, border-box;
+    background-size: auto, 300% 100%;
+    animation: rotateBorderGradient 10s linear infinite;
+
+    box-shadow: 0 15px 10px rgba(0, 0, 0, 0.5);
+}
+
+.pole {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 22%;
+    height: 45%;
+
+    border: 5px solid transparent;
+    background: linear-gradient(155deg, #ffffff 40%, #e3e3e3 100%), linear-gradient(90deg, #fff9db 0%, #ffdf3f 10%, #dcb700 90%, #fff9db 100%);
+    background-origin: padding-box, border-box;
+    background-clip: padding-box, border-box;
+    background-size: auto, 300% 100%;
+    border-radius: 10px;
+
+    animation: rotateBorderGradient 5s linear infinite;
+
+    color: #333;
+    font-family: sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    text-align: center;
+    -webkit-text-stroke: 0;
+}
+
+.button {
+    margin-top: 20px;
+    margin-bottom: 50px;
+    padding: 16px 32px;
+    
+    color: white;
+    font-size: 30px;
+    font-weight: 500;
+
+    border: 5px solid transparent;
+    background: linear-gradient(180deg, #75a8e6 45%, #508cd4 55%), linear-gradient(180deg, #4b9cff 0%, #266abe 80%, #1d5599 100%);
+    background-origin: padding-box, border-box;
+    background-clip: padding-box, border-box;
+    background-size: auto, 300% 100%;
+    border-radius: 12px;
+    box-shadow: 0 10px 1px #1b2a74;
+
+    cursor: pointer;
+
+    font-family: 'Luckiest Guy';
+    -webkit-text-stroke: 1px lightgray;
+}
+
+.button:active {
+    margin-top: 30px;
+    margin-bottom: 40px;
+    box-shadow: none;
+
+}
+
+.uklad_opcje {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+
+    width: 100%;
+}
+
+.opcje_do_wyboru, .spis_kart {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    width: 50%;
+    height: auto;
+}
+
+.opcje_do_wyboru h3{
+    font-size: xx-large;
+    font-weight: 500;
+    margin-top: 20px;
+    color: white;
+
+    animation: textColor 3s infinite;
+
+    -webkit-text-stroke: 1px lightgray;
+}
+
+.filter_columns {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+
+    gap: 20px;
+
+    tab-size: 20px;
+    color: white;
+    font-weight: 600;
+
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.filter_column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    border: 6px solid transparent;
+    padding: 10px;
+    border-radius: 10px;
+    background: linear-gradient(155deg, #92c0f9 25%, #3c75bb 75%), linear-gradient(90deg, #bad9ff 0%, #4b9cff 10%, #0a63d0 30%, #0a63d0 70%, #4b9cff 90%, #bad9ff 100%);
+    background-origin: padding-box, border-box;
+    background-clip: padding-box, border-box;
+    background-size: auto, 300% 100%;
+    animation: rotateBorderGradient 6s linear infinite;
+
+    min-width: 200px;
+    height: auto;
+}
+
+.filter_column h4{
+    font-size: x-large;
+}
+
+.filter_column div{
+    font-size: normal;
+    font-weight: 500;
+    font-size: 20px;
+}
+
+.spis_kart h3{
+    font-size: xx-large;
+    font-weight: 500;
+    margin-top: 20px;
+    color: white;
+
+    animation: textColor 3s infinite;
+
+    -webkit-text-stroke: 1px lightgray;
+}
+
+.spis_kart select {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+    border: 6px solid transparent;
+    padding: 10px;
+    border-radius: 10px;
+    background: linear-gradient(180deg, #75a8e6 45%, #508cd4 55%), linear-gradient(180deg, #4b9cff 0%, #266abe 80%, #1d5599 100%);
+    background-origin: padding-box, border-box;
+    background-clip: padding-box, border-box;
+    background-size: auto, 300% 100%;
+
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+
+    min-width: 300px;
+    height: auto;
+    
+    -webkit-text-stroke: 0px;
+}
+
+.spis_kart select option {
+    background: #75a8e6;
+    color: white;
+    font-weight: 600;
+}
+
+#cards-list option:first-child {
+    color: lightgray;
+    font-weight: 600;
+}

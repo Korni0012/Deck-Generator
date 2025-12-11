@@ -1,0 +1,23 @@
+@import 'deck.css';
+@import 'footer.css';
+@import 'header.css';
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Luckiest Guy';
+    -webkit-text-stroke: 1px #333;
+    background: linear-gradient(0deg, #11193b 0%, #1d38a5 15%, #4867e2 30%, #7500b9 40%, #7500b9 70%, #4867e2 90%, #1d38a5 95%, #11193b 100%);
+    color: #000;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    height: 100vh;
+    width: 100%;
+}
+

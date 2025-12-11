@@ -1,0 +1,775 @@
+{
+  "cards": [
+    {
+      "nazwa": "Electro_Spirit",
+      "wartość": 1,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Kontrola"
+      ]
+    },
+    {
+      "nazwa": "Skeletons",
+      "wartość": 1,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Kontrola"
+      ]
+    },
+    {
+      "nazwa": "Ice_Spirit",
+      "wartość": 1,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Kontrola"
+      ]
+    },
+    {
+      "nazwa": "Zap",
+      "wartość": 2,
+      "typ": "Spell",
+      "specyfikacja": [
+        "Kontrola",
+        "Atak",
+        "Obrona"
+      ]
+    },
+    {
+      "nazwa": "Fire_Spirit",
+      "wartość": 1,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Heal_Spirit",
+      "wartość": 1,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Wsparcie"
+      ]
+    },
+    {
+      "nazwa": "Bats",
+      "wartość": 2,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Horda"
+      ]
+    },
+    {
+      "nazwa": "The_Log",
+      "wartość": 2,
+      "typ": "Spell",
+      "specyfikacja": [
+        "Kontrola",
+        "Atak",
+        "Obrona"
+      ]
+    },
+    {
+      "nazwa": "Mirror",
+      "wartość": 0,
+      "typ": "Spell",
+      "specyfikacja": [
+        "Wsparcie"
+      ]
+    },
+    {
+      "nazwa": "Rage",
+      "wartość": 2,
+      "typ": "Spell",
+      "specyfikacja": [
+        "Wsparcie"
+      ]
+    },
+    {
+      "nazwa": "Ice_Golem",
+      "wartość": 2,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Kontrola",
+        "Obrona"
+      ]
+    },
+    {
+      "nazwa": "Wall_Breakers",
+      "wartość": 2,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Giant_Snowball",
+      "wartość": 2,
+      "typ": "Spell",
+      "specyfikacja": [
+        "Kontrola",
+        "Obrona"
+      ]
+    },
+    {
+      "nazwa": "Tornado",
+      "wartość": 3,
+      "typ": "Spell",
+      "specyfikacja": [
+        "Kontrola",
+        "Obrona"
+      ]
+    },
+    {
+      "nazwa": "Arrows",
+      "wartość": 3,
+      "typ": "Spell",
+      "specyfikacja": [
+        "Atak",
+        "Obrona"
+      ]
+    },
+    {
+      "nazwa": "Goblin_Barrel",
+      "wartość": 3,
+      "typ": "Spell",
+      "specyfikacja": [
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Clone",
+      "wartość": 3,
+      "typ": "Spell",
+      "specyfikacja": [
+        "Wsparcie",
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Earthquake",
+      "wartość": 3,
+      "typ": "Spell",
+      "specyfikacja": [
+        "Kontrola",
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Cannon",
+      "wartość": 3,
+      "typ": "Tower",
+      "specyfikacja": [
+        "Kontrola",
+        "Obrona"
+      ]
+    },
+    {
+      "nazwa": "Tombstone",
+      "wartość": 3,
+      "typ": "Tower",
+      "specyfikacja": [
+        "Obrona",
+        "Kontrola"
+      ]
+    },
+    {
+      "nazwa": "Guards",
+      "wartość": 3,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Kontrola",
+        "Obrona",
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Goblins",
+      "wartość": 2,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Horda",
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Spear_Goblins",
+      "wartość": 2,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Horda",
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Goblin_Gang",
+      "wartość": 3,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Horda",
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Skeleton_Barrel",
+      "wartość": 3,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak",
+        "Horda"
+      ]
+    },
+    {
+      "nazwa": "Bomber",
+      "wartość": 2,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak",
+        "Obrona"
+      ]
+    },
+    {
+      "nazwa": "Archers",
+      "wartość": 3,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Obrona",
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Knight",
+      "wartość": 3,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Kontrola",
+        "Obrona",
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Mega_Minion",
+      "wartość": 3,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Obrona",
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Bandit",
+      "wartość": 3,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak",
+        "Kontrola"
+      ]
+    },
+    {
+      "nazwa": "Minions",
+      "wartość": 3,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Obrona",
+        "Atak",
+        "Horda"
+      ]
+    },
+    {
+      "nazwa": "Skeleton_Army",
+      "wartość": 3,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Obrona",
+        "Horda",
+        "Kontrola"
+      ]
+    },
+    {
+      "nazwa": "Miner",
+      "wartość": 3,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak",
+        "Kontrola"
+      ]
+    },
+    {
+      "nazwa": "Princess",
+      "wartość": 3,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak",
+        "Obrona"
+      ]
+    },
+    {
+      "nazwa": "Ice_Wizard",
+      "wartość": 3,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Kontrola",
+        "Obrona",
+        "Wsparcie"
+      ]
+    },
+    {
+      "nazwa": "Royal_Ghost",
+      "wartość": 3,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak",
+        "Kontrola",
+        "Obrona"
+      ]
+    },
+    {
+      "nazwa": "Valkyrie",
+      "wartość": 4,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Kontrola",
+        "Obrona",
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Musketeer",
+      "wartość": 4,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Obrona",
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Mini_PEKKA",
+      "wartość": 4,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Kontrola",
+        "Obrona",
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Hog_Rider",
+      "wartość": 4,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Battle_Ram",
+      "wartość": 4,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Fisherman",
+      "wartość": 3,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Kontrola",
+        "Obrona"
+      ]
+    },
+    {
+      "nazwa": "Hunter",
+      "wartość": 4,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Obrona",
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Flying_Machine",
+      "wartość": 4,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak",
+        "Obrona"
+      ]
+    },
+    {
+      "nazwa": "Night_Witch",
+      "wartość": 4,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak",
+        "Obrona"
+      ]
+    },
+    {
+      "nazwa": "Lumberjack",
+      "wartość": 4,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak",
+        "Wsparcie"
+      ]
+    },
+    {
+      "nazwa": "Inferno_Dragon",
+      "wartość": 4,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Obrona",
+        "Atak",
+        "Kontrola"
+      ]
+    },
+    {
+      "nazwa": "Baby_Dragon",
+      "wartość": 4,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak",
+        "Obrona"
+      ]
+    },
+    {
+      "nazwa": "Dark_Prince",
+      "wartość": 4,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak",
+        "Obrona"
+      ]
+    },
+    {
+      "nazwa": "Phoenix",
+      "wartość": 4,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Obrona",
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Tesla",
+      "wartość": 4,
+      "typ": "Tower",
+      "specyfikacja": [
+        "Kontrola",
+        "Obrona"
+      ]
+    },
+    {
+      "nazwa": "Furnace",
+      "wartość": 5,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Obrona",
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Goblin_Cage",
+      "wartość": 4,
+      "typ": "Tower",
+      "specyfikacja": [
+        "Obrona",
+        "Kontrola"
+      ]
+    },
+    {
+      "nazwa": "Bomb_Tower",
+      "wartość": 4,
+      "typ": "Tower",
+      "specyfikacja": [
+        "Obrona",
+        "Kontrola"
+      ]
+    },
+    {
+      "nazwa": "Mortar",
+      "wartość": 4,
+      "typ": "Tower",
+      "specyfikacja": [
+        "Atak",
+        "Obrona"
+      ]
+    },
+    {
+      "nazwa": "Fireball",
+      "wartość": 4,
+      "typ": "Spell",
+      "specyfikacja": [
+        "Atak",
+        "Obrona"
+      ]
+    },
+    {
+      "nazwa": "Poison",
+      "wartość": 4,
+      "typ": "Spell",
+      "specyfikacja": [
+        "Atak",
+        "Kontrola"
+      ]
+    },
+    {
+      "nazwa": "Freeze",
+      "wartość": 4,
+      "typ": "Spell",
+      "specyfikacja": [
+        "Kontrola",
+        "Obrona",
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Barbarians",
+      "wartość": 5,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Obrona",
+        "Atak",
+        "Horda"
+      ]
+    },
+    {
+      "nazwa": "Wizard",
+      "wartość": 5,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak",
+        "Obrona"
+      ]
+    },
+    {
+      "nazwa": "Executioner",
+      "wartość": 5,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak",
+        "Obrona"
+      ]
+    },
+    {
+      "nazwa": "Electro_Dragon",
+      "wartość": 5,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak",
+        "Obrona",
+        "Kontrola"
+      ]
+    },
+    {
+      "nazwa": "Balloon",
+      "wartość": 5,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Prince",
+      "wartość": 5,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak",
+        "Obrona"
+      ]
+    },
+    {
+      "nazwa": "Bowler",
+      "wartość": 5,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Kontrola",
+        "Atak",
+        "Obrona"
+      ]
+    },
+    {
+      "nazwa": "Giant",
+      "wartość": 5,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Royal_Hogs",
+      "wartość": 5,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak",
+        "Horda"
+      ]
+    },
+    {
+      "nazwa": "Witch",
+      "wartość": 5,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Kontrola",
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Minion_Horde",
+      "wartość": 5,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Obrona",
+        "Atak",
+        "Horda"
+      ]
+    },
+    {
+      "nazwa": "Inferno_Tower",
+      "wartość": 5,
+      "typ": "Tower",
+      "specyfikacja": [
+        "Obrona",
+        "Kontrola"
+      ]
+    },
+    {
+      "nazwa": "Goblin_Hut",
+      "wartość": 4,
+      "typ": "Tower",
+      "specyfikacja": [
+        "Obrona",
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Rocket",
+      "wartość": 6,
+      "typ": "Spell",
+      "specyfikacja": [
+        "Atak",
+        "Obrona"
+      ]
+    },
+    {
+      "nazwa": "Lightning",
+      "wartość": 6,
+      "typ": "Spell",
+      "specyfikacja": [
+        "Atak",
+        "Obrona",
+        "Kontrola"
+      ]
+    },
+    {
+      "nazwa": "Elite_Barbarians",
+      "wartość": 6,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak",
+        "Obrona"
+      ]
+    },
+    {
+      "nazwa": "Royal_Giant",
+      "wartość": 6,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Goblin_Giant",
+      "wartość": 6,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Sparky",
+      "wartość": 6,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak",
+        "Obrona"
+      ]
+    },
+    {
+      "nazwa": "X-Bow",
+      "wartość": 6,
+      "typ": "Tower",
+      "specyfikacja": [
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Elixir_Collector",
+      "wartość": 6,
+      "typ": "Tower",
+      "specyfikacja": [
+        "Wsparcie"
+      ]
+    },
+    {
+      "nazwa": "P.E.K.K.A",
+      "wartość": 7,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Obrona",
+        "Atak",
+        "Kontrola"
+      ]
+    },
+    {
+      "nazwa": "Lava_Hound",
+      "wartość": 7,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Mega_Knight",
+      "wartość": 7,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Gejowe"
+      ]
+    },
+    {
+      "nazwa": "Electro_Giant",
+      "wartość": 7,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak",
+        "Kontrola"
+      ]
+    },
+    {
+      "nazwa": "Barbarian_Hut",
+      "wartość": 6,
+      "typ": "Tower",
+      "specyfikacja": [
+        "Obrona",
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Golem",
+      "wartość": 8,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak"
+      ]
+    },
+    {
+      "nazwa": "Three_Musketeers",
+      "wartość": 9,
+      "typ": "Troop",
+      "specyfikacja": [
+        "Atak",
+        "Obrona"
+      ]
+    }
+  ]
+}
